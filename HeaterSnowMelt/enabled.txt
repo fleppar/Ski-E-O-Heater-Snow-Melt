@@ -1,0 +1,1 @@
+This file tells UE4SS to load the mod. Delete or rename it to disable the mod.
